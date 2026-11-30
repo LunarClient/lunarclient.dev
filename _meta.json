@@ -5,5 +5,9 @@
     "server-mappings": "Server Mappings",
     "deep-links": "Deep Links",
     "client-brand": "Client Brand",
-    "server-partner-program": "Server Partner Program"
+    "server-partner-program": "Server Partner Program",
+    "api": {
+        "title": "Lunar Client API",
+        "href": "/api"
+    }
 }
