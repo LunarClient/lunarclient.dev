@@ -6,8 +6,8 @@
     "deep-links": "Deep Links",
     "client-brand": "Client Brand",
     "server-partner-program": "Server Partner Program",
-    "api": {
-        "title": "Lunar Client API",
-        "href": "/api"
+    "http-api": {
+        "title": "HTTP API",
+        "href": "/http-api"
     }
 }
