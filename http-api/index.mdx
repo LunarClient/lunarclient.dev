@@ -1,0 +1,27 @@
+# HTTP API
+
+The HTTP API returns public Lunar Client player data as JSON over HTTPS. No authentication is required.
+
+Base URL:
+
+```
+https://api.lunarclientprod.com
+```
+
+## Rate Limits
+
+Requests are rate limited per IP address. Going over the limit returns a `429 Too Many Requests`:
+
+```json
+{ "error": "RATE_LIMITED" }
+```
+
+## Endpoints
+
+<ApiEndpoints />
+
+## OpenAPI Specification
+
+The OpenAPI specification is at [api.lunarclientprod.com/openapi.json](https://api.lunarclientprod.com/openapi.json).
+
+Questions? Ask in the [Lunar Client Developer Discord](https://discord.gg/3T9Atyb6pf).
