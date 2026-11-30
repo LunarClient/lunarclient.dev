@@ -1,0 +1,32 @@
+# HTTP API
+
+The Lunar Client HTTP API gives you access to public Lunar Client player data over HTTPS. Requests don't need
+authentication, and every response is JSON.
+
+All endpoints are served from the following base URL:
+
+```
+https://api.lunarclientprod.com
+```
+
+## Rate Limits
+
+Endpoints are rate limited per IP address. Requests over the limit receive a `429 Too Many Requests` response with the
+following body, so wait before retrying:
+
+```json
+{ "error": "RATE_LIMITED" }
+```
+
+## Endpoints
+
+Each endpoint has its own page with its parameters, response schemas, and example requests you can send from your browser.
+
+<ApiEndpoints />
+
+## OpenAPI Specification
+
+The full OpenAPI specification is available at [api.lunarclientprod.com/openapi.json](https://api.lunarclientprod.com/openapi.json).
+You can use it to generate a client in your language of choice.
+
+If you have questions about the HTTP API, you can join the [Lunar Client Developer Discord](https://discord.gg/3T9Atyb6pf).
