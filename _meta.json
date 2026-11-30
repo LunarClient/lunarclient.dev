@@ -3,6 +3,10 @@
     "maven-repository": "Maven Repository",
     "apollo": "Apollo",
     "server-mappings": "Server Mappings",
+    "http-api": {
+        "title": "HTTP API",
+        "href": "/http-api"
+    },
     "deep-links": "Deep Links",
     "client-brand": "Client Brand",
     "server-partner-program": "Server Partner Program"
